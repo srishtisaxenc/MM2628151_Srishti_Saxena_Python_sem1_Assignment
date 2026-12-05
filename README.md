@@ -5,10 +5,6 @@ Programming for Managers assignment and BigMart Sales Data Analysis project usin
 **Name:** Srishti Saxena
 **Subject:** Programming for Managers (Semester 1)
 
-📓 **[Open the complete notebook](MM2628151_Srishti_Saxena_Python_sem1_Assignment.ipynb)**
-
----
-
 ## 📝 Part 1: Assignment
 
 | Question | Topic |
